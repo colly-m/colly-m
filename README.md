@@ -5,7 +5,7 @@ My name is Collins, and I'm a Software & Blockchain Developer well vast in:
 Blockchain dev lang: 
                                         Solidity, clarity and cadence. 
 
-- 🔭 I’m currently working on a NFT Market place for music and Art as a whole
+- 🔭 I’m currently working on eARThyFiTi an NFT Market place for music and Art as a whole
 - 🌱 I’m currently learning AI Governance.
 - 👯 I’m looking to collaborate on DeFi projects, NFT projects and also learing Tokenomics
 - 📫 How to reach me: https://x.com/cndanycollins
